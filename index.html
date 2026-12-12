@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Assignment &amp; Lab Report Cover Page Generator</title>
+<meta name="description" content="Make a clean A4 cover page for assignments, lab reports and projects. Add your logo, then print or save as PDF. Free, no login.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Cover Page Generator</h1>
+  <p>Assignment, Lab Report, Project: form fill করো, Print → Save as PDF · যেকোনো department/university-র জন্য</p>
+</header>
+<main>
+<div class="layout">
+  <div class="card form">
+    <label for="inst">Institute / University</label>
+    <input id="inst" value="Your University Name">
+    <label for="dept">Department</label>
+    <input id="dept" value="Department of Civil Engineering">
+    <label for="logo">Logo (নিজের institute-র logo upload করো, optional)</label>
+    <input id="logo" type="file" accept="image/*">
+    <button class="ghost small" id="clearLogo" type="button" style="margin-top:6px">Remove logo</button>
+    <label for="type">Document type</label>
+    <select id="type"><option>Assignment</option><option>Lab Report</option><option>Project Report</option><option>Term Paper</option><option>Presentation</option></select>
+    <label for="code">Course code</label><input id="code" placeholder="e.g. CE 301">
+    <label for="title">Course title</label><input id="title" placeholder="e.g. Structural Analysis and Design I">
+    <label for="topic">Topic / Experiment name</label><input id="topic" placeholder="e.g. Experiment 3: Slump Test">
+    <label for="members">Submitted by (প্রতি line-এ একজন: Name, Roll)</label>
+    <textarea id="members" rows="3" placeholder="Your Name&#10;Roll: 2001001&#10;Level-3, Term-2, Section A"></textarea>
+    <label for="tname">Submitted to: Name</label><input id="tname" placeholder="Teacher name">
+    <label for="tdesig">Designation</label><input id="tdesig" placeholder="e.g. Assistant Professor">
+    <label for="tdept">Teacher's department</label><input id="tdept" placeholder="Department of Civil Engineering">
+    <label for="date">Submission date</label><input id="date" type="date">
+    <button id="print" style="margin-top:14px;width:100%">🖨️ Print / Save as PDF</button>
+    <p style="color:#5b6678;font-size:.8rem">Print dialog-এ Destination: "Save as PDF", Paper: A4, Margins: None.</p>
+  </div>
+  <div id="stage"><div id="stageInner">
+    <div class="sheet" id="sheet">
+      <img id="p-logo" class="hide" alt="Logo">
+      <h2 id="p-inst"></h2>
+      <h3 id="p-dept"></h3>
+      <div class="rule"></div>
+      <div class="type" id="p-type"></div>
+      <div class="course"><div id="p-code"></div><div class="t" id="p-title"></div></div>
+      <div class="topic" id="p-topic-wrap"><span>Topic</span><div class="v" id="p-topic"></div></div>
+      <div class="two">
+        <div><h4>Submitted by</h4><div id="p-members"></div></div>
+        <div><h4>Submitted to</h4><div id="p-tname"></div><div id="p-tdesig"></div><div id="p-tdept"></div></div>
+      </div>
+      <div class="date" id="p-date-wrap">Date of submission: <b id="p-date"></b></div>
+    </div>
+  </div></div>
+</div>
+</main>
+<footer>Open source · MIT License · Logo ও নাম শুধু তোমার browser-এ থাকে, কোথাও upload হয় না</footer>
+<script src="script.js"></script>
+</body>
+</html>
